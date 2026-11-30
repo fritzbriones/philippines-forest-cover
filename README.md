@@ -1,5 +1,7 @@
 # Philippine Forest Cover by Region (2020)
 
+> 📝 **[Read the one-page decision memo](DECISION_MEMO.md)**: the recommendation, expected impact, risks and next step for decision-makers.
+
 A reproducible R-based geospatial workflow for mapping forest-cover distribution across the 17 administrative regions of the Philippines.
 
 ![Philippine Forest Cover by Region (2020)](ph_forest_cover_2020.png)
